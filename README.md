@@ -3,14 +3,10 @@
 Sistema web de gestão para laboratórios de prótese dentária, desenvolvido como Projeto Interdisciplinar da FATEC Rio Preto (4º semestre). A aplicação permite o controle de usuários, dentistas, protéticos, serviços e pedidos em um único fluxo, com cálculo automático de valores e acompanhamento de status.
 
 | Login | Cadastro |
-|:---:|:---:|
+|---|---|
 | ![Login](images/login.png) | ![Cadastro](images/cadastro.png) |
-
-| Serviços | Pedidos |
-|:---:|:---:|
+| **Serviços** | **Pedidos** |
 | ![Serviços](images/servicos.png) | ![Pedidos](images/pedidos.png) |
-
----
 
 ## Tecnologias utilizadas
 
@@ -21,8 +17,6 @@ Sistema web de gestão para laboratórios de prótese dentária, desenvolvido co
 - HTML5, CSS3, Bootstrap
 - Git e GitHub
 
----
-
 ## Funcionalidades
 
 - Cadastro e autenticação de usuários
@@ -31,8 +25,6 @@ Sistema web de gestão para laboratórios de prótese dentária, desenvolvido co
 - Criação e acompanhamento de pedidos (com carrinho)
 - Controle de status dos pedidos
 - Cálculo automático do valor total dos pedidos
-
----
 
 ## Estrutura do projeto
 
@@ -47,8 +39,6 @@ Views/
 wwwroot/
 ```
 
----
-
 ## Como executar
 
 ### Pré-requisitos
@@ -56,10 +46,15 @@ wwwroot/
 - [.NET 10 SDK](https://dotnet.microsoft.com/download)
 - SQL Server (LocalDB, Express ou completo)
 - Visual Studio 2022+ (ou VS Code com extensão C#)
+- Ferramenta do EF Core:
+
+```bash
+dotnet tool install --global dotnet-ef
+```
 
 ### Passo a passo
 
-1. Clone o repositório
+1. Clone o repositório:
 
 ```bash
 git clone https://github.com/Murilo004/lab-protese.git
@@ -73,25 +68,25 @@ git clone https://github.com/Murilo004/lab-protese.git
 }
 ```
 
-3. Restaure as dependências
+3. Restaure as dependências:
 
 ```bash
 dotnet restore
 ```
 
-4. Aplique as migrações para criar o banco de dados
+4. Aplique as migrações para criar o banco de dados:
 
 ```bash
 dotnet ef database update
 ```
 
-5. Execute a aplicação
+5. Execute a aplicação:
 
 ```bash
 dotnet run
 ```
 
----
+6. Acesse `https://localhost:PORTA` (a porta aparece no terminal) e crie sua conta na tela de **Cadastro**.
 
 ## Aprendizados
 
@@ -104,12 +99,10 @@ Durante o desenvolvimento deste projeto foi possível aplicar na prática:
 - Correção de vulnerabilidades de segurança (ex: IDOR) e validações de dados
 - Versionamento colaborativo com Git e GitHub
 
----
-
 ## Desenvolvido por
 
 - Murilo Sonsin Ralio — [Murilo Rálio](https://github.com/Murilo004)
 - Gabriel Henrique Gonçalves Vicente — [Gabriel Vicente](https://github.com/gabrielvicente3425-droid)
-- Christian Gabriel Alves Avelino
+- Chrystian Gabriel Alves Avelino
 
 Projeto desenvolvido para a disciplina de Projeto Interdisciplinar da FATEC.
